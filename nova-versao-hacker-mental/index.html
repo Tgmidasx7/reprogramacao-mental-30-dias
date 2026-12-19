@@ -2,9 +2,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hacker Mental — 30 Dias para Despertar uma Nova Mente</title><meta name="description" content="Jornada guiada de 30 dias: quiz de trilha pessoal, ritual em quatro tempos, áudios, diário e garantia de 7 dias.">
 <meta property="og:title" content="Hacker Mental — 30 Dias para Despertar uma Nova Mente"><meta property="og:description" content="Jornada guiada de 30 dias: quiz de trilha pessoal, ritual em quatro tempos, áudios, diário e garantia de 7 dias.">
-<meta property="og:type" content="website"><meta name="theme-color" content="#120826">
+<meta property="og:type" content="website"><meta name="theme-color" content="#0b0614">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
-<style>:root{--bg:#0d0618;--tx:#f3efff;--mut:#b9aedd;--a1:#b18cff;--a2:#4de3ff;--card:rgba(255,255,255,.05);--bd:rgba(255,255,255,.13)}
+<style>:root{--bg:#0b0614;--tx:#ffffff;--mut:#d8d2ea;--a1:#8cff00;--a2:#c9b8ff;--card:rgba(27,15,51,.72);--bd:rgba(201,184,255,.28)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:hidden}
 :root{--r:20px}
@@ -80,12 +80,44 @@ background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 14px 34px -1
 .wave{display:flex;gap:4px;align-items:center;height:34px}.wave i{flex:1;background:var(--a1);border-radius:4px;height:30%;opacity:.75}
 .playing .wave i{animation:w 1s ease-in-out infinite alternate}.wave i:nth-child(2n){animation-delay:.15s}.wave i:nth-child(3n){animation-delay:.3s}
 @keyframes w{from{height:18%}to{height:95%}}
+
+body{background:radial-gradient(900px 560px at 85% -5%,rgba(91,46,166,.55),transparent 60%),radial-gradient(760px 520px at -10% 22%,rgba(59,29,110,.5),transparent 60%),var(--bg)}
+h1,h2{text-transform:uppercase;letter-spacing:-.015em;font-weight:850}
+h1 em,h2 em{background:none;-webkit-background-clip:initial;color:var(--a1)}
+.kick{color:var(--a2)} .tag,.when{color:var(--a1)}
+.cta{background:linear-gradient(180deg,#d9ff7a,#6fd400);color:#142b00;box-shadow:0 14px 38px -12px rgba(140,255,0,.65);animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 14px 38px -12px rgba(140,255,0,.45)}50%{box-shadow:0 14px 46px -8px rgba(140,255,0,.8)}}
+header.top{position:sticky;top:0;z-index:30;background:rgba(11,6,20,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(140,255,0,.35)}
+.logo small{display:block;color:var(--a1);letter-spacing:.28em;font-size:.62rem;font-weight:700}
+.brain{color:var(--a1);font-size:1.5rem;margin-right:10px;vertical-align:-4px}
+.marquee{background:linear-gradient(90deg,#a6ff2e,#8cff00);color:#1d0b3d;overflow:hidden;padding:12px 0;font-weight:850;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 22s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-art{max-width:520px;margin:8px auto 0;opacity:.95}
+.stats{border:1px solid var(--bd);border-radius:var(--r);background:var(--card);padding:6px 0}
+.stat{background:none;border:0;border-radius:0;backdrop-filter:none}
+.stat+.stat{border-left:1px solid var(--bd)}
+.card .ic{display:inline-grid;place-items:center;width:46px;height:46px;border:1px solid rgba(140,255,0,.45);border-radius:14px;background:rgba(140,255,0,.07)}
+.offer{border-color:rgba(140,255,0,.6);box-shadow:0 30px 90px -34px rgba(140,255,0,.55)}
+.big{color:var(--a1)} summary::marker{color:var(--a1)}
+body.paused *{animation:none!important}
+.pause{width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:rgba(59,29,110,.5);color:var(--a1);cursor:pointer;font-weight:800}
+.jtabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:rgba(27,15,51,.8);border:1px solid var(--bd);border-radius:999px;padding:6px;max-width:640px;margin:24px auto}
+.jtab{flex:1;border:0;background:transparent;color:var(--mut);padding:11px 8px;border-radius:999px;cursor:pointer;font-weight:750;font-size:.85rem}
+.jtab[aria-selected=true]{background:linear-gradient(180deg,#d9ff7a,#6fd400);color:#142b00}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style></head>
 <body><div id="prog"></div><canvas id="stars" aria-hidden="true"></canvas>
-<header class="wrap"><nav><span class="logo">HACKER <b>MENTAL</b></span><span class="pill">Nova versão · em teste</span></nav></header>
+<header class="top"><div class="wrap"><nav><span class="logo"><span class="brain" aria-hidden="true">🧠</span>HACKER <b>MENTAL</b><small>EM 30 DIAS</small></span><span style="display:flex;gap:10px;align-items:center"><button class="pause" id="pause" aria-label="Pausar animações">❚❚</button><a class="pill" href="#oferta" style="text-decoration:none;color:#fff">Ver oferta</a></span></nav></div></header>
 <main>
-<section class="hero wrap"><p class="kick">Hacker Mental · 30 dias</p><h1>Desperte uma <em>nova mente</em> em 30 dias</h1><p class="sub">Você não é preguiçoso. Você carrega padrões antigos. Um ritual curto por dia para enxergar, soltar, receber e florescer — direto no celular.</p>
+<section class="hero wrap"><svg class="hero-art" viewBox="0 0 520 240" role="img" aria-label="Cabeça translúcida com rede neural verde luminosa">
+<defs><radialGradient id="hg" cx="50%" cy="40%"><stop offset="0%" stop-color="#5b2ea6" stop-opacity=".85"/><stop offset="100%" stop-color="#140a2b" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="260" cy="120" rx="250" ry="115" fill="url(#hg)"/>
+<path d="M300 30c55 8 92 48 92 98 0 34-16 58-38 76l-6 26h-58l4-34c-34-8-60-34-66-70-7-48 28-96 72-96z" fill="rgba(201,184,255,.10)" stroke="rgba(201,184,255,.55)" stroke-width="1.6"/>
+<g stroke="rgba(140,255,0,.75)" stroke-width="1.3">
+<path d="M270 70 320 55 360 90 330 130 280 125 250 95Z" fill="none"/><path d="M320 55 330 130M270 70l10 55M360 90l-80 35M250 95l80 35" fill="none"/></g>
+<g fill="#8cff00"><circle cx="270" cy="70" r="5"/><circle cx="320" cy="55" r="6"/><circle cx="360" cy="90" r="5"/><circle cx="330" cy="130" r="6"/><circle cx="280" cy="125" r="5"/><circle cx="250" cy="95" r="4"/></g>
+<g fill="#c9b8ff"><circle cx="120" cy="60" r="2.4"/><circle cx="160" cy="150" r="2"/><circle cx="430" cy="70" r="2.4"/><circle cx="450" cy="160" r="2"/><circle cx="90" cy="110" r="1.8"/></g></svg><p class="kick">Hacker Mental · 30 dias</p><h1>Desperte uma <em>nova mente</em> em 30 dias</h1><p class="sub">Você não é preguiçoso. Você carrega padrões antigos. Um ritual curto por dia para enxergar, soltar, receber e florescer — direto no celular.</p>
 <a class="cta" href="#oferta">Quero começar a travessia</a>
 <p class="price">De <s>R$ 497</s> por <b>R$ 47</b> · Pagamento único · sem mensalidade</p>
 <div class="phone" aria-label="Prévia da experiência no celular"><div class="screen">
@@ -94,11 +126,14 @@ background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 14px 34px -1
     <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <p id="breath" class="note">Respiração guiada de 1 minuto</p></div></div>
 <div class="stats"><div class="stat"><b>30 dias</b>guiados, um ritual por dia</div><div class="stat"><b>4 tempos</b>enxergar · soltar · receber · florescer</div><div class="stat"><b>7 dias</b>de garantia para experimentar</div></div></section>
+<div class="marquee" aria-hidden="true"><div>Prosperidade ✦ Foco ✦ Saúde ✦ Qualidade de vida ✦ Prosperidade ✦ Foco ✦ Saúde ✦ Qualidade de vida ✦&nbsp;</div></div>
 <section class="wrap center"><p class="kick">Sua trilha pessoal</p><h2>O que mais te trava hoje?</h2><p class="sub">Quatro perguntas simples, menos de um minuto. No fim, você descobre a trilha feita para o seu momento.</p><div class="quiz" id="quiz" aria-live="polite"></div></section>
 <section class="wrap"><p class="kick center">O peso invisível</p><h2 class="center">Você carrega padrões antigos</h2>
 <p class="sub center">Histórias que você ouviu, medos que herdou, hábitos que se repetem sem perceber. Reconhece algum?</p><div class="grid"><article class="card rv"><span class="ic">⏳</span><p class="tag">O adiamento</p><h3>Você sabe o que fazer, mas não faz</h3><p>Planeja, se inspira, salva ideias… e na hora de agir, algo te puxa de volta. “Segunda-feira eu começo” — há meses.</p></article><article class="card rv"><span class="ic">💸</span><p class="tag">A escassez</p><h3>Dinheiro entra e some</h3><p>Você até ganha, mas não retém. Medo de cobrar, culpa ao receber, um teto invisível sobre cada avanço.</p></article><article class="card rv"><span class="ic">↩️</span><p class="tag">O recuo</p><h3>Quase lá… e você volta atrás</h3><p>Quando algo começa a dar certo, surge um tropeço estranho: atraso, desistência, conflito. Os mesmos ciclos, em áreas diferentes.</p></article><article class="card rv"><span class="ic">🌪️</span><p class="tag">O ruído</p><h3>Mente barulhenta, foco nenhum</h3><p>Comparação constante, autocrítica em repetição e atenção espalhada. Começa dez coisas, termina nenhuma.</p></article></div></section>
 <section class="wrap"><p class="kick center">Como funciona</p><h2 class="center">Um ritual simples, em quatro tempos</h2>
-<p class="sub center">Nada de esforço pesado: fones, poucos minutos e aparecer todos os dias. A jornada cuida da ordem — você atravessa.</p><div class="steps"><article class="step rv"><p class="when">Dias 1–7 · Despertar</p><h3>Enxergar</h3><p>Perceber, com clareza e sem julgamento, quais padrões antigos vêm decidindo por você no automático.</p></article><article class="step rv"><p class="when">Dias 8–14 · Libertação</p><h3>Soltar</h3><p>Exercícios guiados e leves para afrouxar crenças de escassez, medo e autossabotagem.</p></article><article class="step rv"><p class="when">Dias 15–21 · Nova frequência</p><h3>Receber</h3><p>Áudios e pequenas ações diárias para cultivar foco, disciplina, merecimento e confiança.</p></article><article class="step rv"><p class="when">Dias 22–30 · Travessia completa</p><h3>Florescer</h3><p>Um ritual de manutenção de poucos minutos para a nova postura virar seu jeito natural de viver.</p></article></div></section>
+<p class="sub center">Nada de esforço pesado: fones, poucos minutos e aparecer todos os dias. A jornada cuida da ordem — você atravessa.</p><div class="jtabs" role="tablist"><button class="jtab" role="tab" aria-selected="true" data-info='["Dias 1–7 · Despertar", "Enxergar", "Perceber, com clareza e sem julgamento, quais padrões antigos vêm decidindo por você no automático."]'>Dias 1–7</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 8–14 · Libertação", "Soltar", "Exercícios guiados e leves para afrouxar crenças de escassez, medo e autossabotagem."]'>Dias 8–14</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 15–21 · Nova frequência", "Receber", "Áudios e pequenas ações diárias para cultivar foco, disciplina, merecimento e confiança."]'>Dias 15–21</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 22–30 · Travessia completa", "Florescer", "Um ritual de manutenção de poucos minutos para a nova postura virar seu jeito natural de viver."]'>Dias 22–30</button></div>
+<div class="panel"><p class="when" id="j-when">Dias 1–7 · Despertar</p><h3 id="j-t">Enxergar</h3><p id="j-p">Perceber, com clareza e sem julgamento, quais padrões antigos vêm decidindo por você no automático.</p></div>
+<div class="steps"><article class="step rv"><p class="when">Dias 1–7 · Despertar</p><h3>Enxergar</h3><p>Perceber, com clareza e sem julgamento, quais padrões antigos vêm decidindo por você no automático.</p></article><article class="step rv"><p class="when">Dias 8–14 · Libertação</p><h3>Soltar</h3><p>Exercícios guiados e leves para afrouxar crenças de escassez, medo e autossabotagem.</p></article><article class="step rv"><p class="when">Dias 15–21 · Nova frequência</p><h3>Receber</h3><p>Áudios e pequenas ações diárias para cultivar foco, disciplina, merecimento e confiança.</p></article><article class="step rv"><p class="when">Dias 22–30 · Travessia completa</p><h3>Florescer</h3><p>Um ritual de manutenção de poucos minutos para a nova postura virar seu jeito natural de viver.</p></article></div></section>
 <section class="wrap center"><p class="kick">Quatro pilares</p><h2>Uma jornada, quatro despertares</h2>
 <div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true" data-info='["Prosperidade", "Observar crenças sobre merecimento e dinheiro, e dar direção concreta à ambição.", "Ritual do dia: nomear um objetivo e um próximo passo financeiro."]'>Prosperidade</button><button class="tab" role="tab" aria-selected="false" data-info='["Foco", "Proteger a atenção da dispersão e da comparação constante.", "Ritual do dia: 25 minutos de uma única tarefa, celular longe."]'>Foco</button><button class="tab" role="tab" aria-selected="false" data-info='["Saúde", "Cuidar da energia que sustenta a mudança: sono, pausa e corpo.", "Ritual do dia: respiração guiada antes de dormir."]'>Saúde</button><button class="tab" role="tab" aria-selected="false" data-info='["Qualidade de vida", "Crescer sem abrir mão de viver bem: presença nas relações e no descanso.", "Ritual do dia: uma pausa sem tela, com intenção."]'>Qualidade de vida</button></div>
 <div class="panel"><h3 id="panel-t">Prosperidade</h3><p id="panel-p">Observar crenças sobre merecimento e dinheiro, e dar direção concreta à ambição.</p>
@@ -147,6 +182,10 @@ const pl=$('#play');if(pl){let on=false,t0;pl.onclick=()=>{on=!on;pl.textContent
 pl.setAttribute('aria-label',on?'Pausar respiração guiada':'Iniciar respiração guiada');
 document.querySelector('.screen').classList.toggle('playing',on);
 $('#breath').textContent=on?'Inspire… 4 · Segure… 4 · Expire… 6':'Respiração guiada de 1 minuto'}}
+const pz=$('#pause');if(pz)pz.onclick=()=>{document.body.classList.toggle('paused');
+pz.textContent=document.body.classList.contains('paused')?'▶':'❚❚'};
+$$('.jtab').forEach(t=>t.onclick=()=>{$$('.jtab').forEach(u=>u.setAttribute('aria-selected',u===t));
+const d=JSON.parse(t.dataset.info);$('#j-when').textContent=d[0];$('#j-t').textContent=d[1];$('#j-p').textContent=d[2]});
 // quiz
 const Q=window.QUIZ;if(Q){let i=0,score={};const box=$('#quiz');
 const render=()=>{if(i>=Q.q.length){const win=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];

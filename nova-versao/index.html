@@ -2,9 +2,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Reprogramação Mental em 30 Dias — Pense maior. Aja à altura.</title><meta name="description" content="Programa de 30 dias para dar direção à ambição, proteger o foco e construir a próxima fase: prosperidade, foco, saúde e qualidade de vida.">
 <meta property="og:title" content="Reprogramação Mental em 30 Dias — Pense maior. Aja à altura."><meta property="og:description" content="Programa de 30 dias para dar direção à ambição, proteger o foco e construir a próxima fase: prosperidade, foco, saúde e qualidade de vida.">
-<meta property="og:type" content="website"><meta name="theme-color" content="#0b1e3a">
+<meta property="og:type" content="website"><meta name="theme-color" content="#0b0614">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
-<style>:root{--bg:#071426;--tx:#eef4ff;--mut:#a9bcd8;--a1:#f2c14e;--a2:#57c8ff;--card:rgba(255,255,255,.055);--bd:rgba(255,255,255,.14)}
+<style>:root{--bg:#0b0614;--tx:#ffffff;--mut:#d8d2ea;--a1:#8cff00;--a2:#c9b8ff;--card:rgba(27,15,51,.72);--bd:rgba(201,184,255,.28)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;overflow-x:hidden}
 :root{--r:20px}
@@ -80,12 +80,44 @@ background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 14px 34px -1
 .wave{display:flex;gap:4px;align-items:center;height:34px}.wave i{flex:1;background:var(--a1);border-radius:4px;height:30%;opacity:.75}
 .playing .wave i{animation:w 1s ease-in-out infinite alternate}.wave i:nth-child(2n){animation-delay:.15s}.wave i:nth-child(3n){animation-delay:.3s}
 @keyframes w{from{height:18%}to{height:95%}}
+
+body{background:radial-gradient(900px 560px at 85% -5%,rgba(91,46,166,.55),transparent 60%),radial-gradient(760px 520px at -10% 22%,rgba(59,29,110,.5),transparent 60%),var(--bg)}
+h1,h2{text-transform:uppercase;letter-spacing:-.015em;font-weight:850}
+h1 em,h2 em{background:none;-webkit-background-clip:initial;color:var(--a1)}
+.kick{color:var(--a2)} .tag,.when{color:var(--a1)}
+.cta{background:linear-gradient(180deg,#d9ff7a,#6fd400);color:#142b00;box-shadow:0 14px 38px -12px rgba(140,255,0,.65);animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 14px 38px -12px rgba(140,255,0,.45)}50%{box-shadow:0 14px 46px -8px rgba(140,255,0,.8)}}
+header.top{position:sticky;top:0;z-index:30;background:rgba(11,6,20,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(140,255,0,.35)}
+.logo small{display:block;color:var(--a1);letter-spacing:.28em;font-size:.62rem;font-weight:700}
+.brain{color:var(--a1);font-size:1.5rem;margin-right:10px;vertical-align:-4px}
+.marquee{background:linear-gradient(90deg,#a6ff2e,#8cff00);color:#1d0b3d;overflow:hidden;padding:12px 0;font-weight:850;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 22s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero-art{max-width:520px;margin:8px auto 0;opacity:.95}
+.stats{border:1px solid var(--bd);border-radius:var(--r);background:var(--card);padding:6px 0}
+.stat{background:none;border:0;border-radius:0;backdrop-filter:none}
+.stat+.stat{border-left:1px solid var(--bd)}
+.card .ic{display:inline-grid;place-items:center;width:46px;height:46px;border:1px solid rgba(140,255,0,.45);border-radius:14px;background:rgba(140,255,0,.07)}
+.offer{border-color:rgba(140,255,0,.6);box-shadow:0 30px 90px -34px rgba(140,255,0,.55)}
+.big{color:var(--a1)} summary::marker{color:var(--a1)}
+body.paused *{animation:none!important}
+.pause{width:42px;height:42px;border-radius:50%;border:1px solid var(--bd);background:rgba(59,29,110,.5);color:var(--a1);cursor:pointer;font-weight:800}
+.jtabs{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:rgba(27,15,51,.8);border:1px solid var(--bd);border-radius:999px;padding:6px;max-width:640px;margin:24px auto}
+.jtab{flex:1;border:0;background:transparent;color:var(--mut);padding:11px 8px;border-radius:999px;cursor:pointer;font-weight:750;font-size:.85rem}
+.jtab[aria-selected=true]{background:linear-gradient(180deg,#d9ff7a,#6fd400);color:#142b00}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 </style></head>
 <body><div id="prog"></div><canvas id="stars" aria-hidden="true"></canvas>
-<header class="wrap"><nav><span class="logo">Reprogramação <b>Mental</b> · 30 Dias</span><span class="pill">Nova versão · em teste</span></nav></header>
+<header class="top"><div class="wrap"><nav><span class="logo"><span class="brain" aria-hidden="true">🧠</span>Reprogramação <b>Mental</b> · 30 Dias<small>EM 30 DIAS</small></span><span style="display:flex;gap:10px;align-items:center"><button class="pause" id="pause" aria-label="Pausar animações">❚❚</button><a class="pill" href="#oferta" style="text-decoration:none;color:#fff">Ver oferta</a></span></nav></div></header>
 <main>
-<section class="hero wrap"><p class="kick">Reprogramação mental em 30 dias</p><h1>Pense maior. <em>Aja à altura.</em></h1><p class="sub">Sua próxima fase precisa de uma nova postura. Dê direção à ambição, proteja seu foco e abra espaço para a vida que quer construir.</p>
+<section class="hero wrap"><svg class="hero-art" viewBox="0 0 520 240" role="img" aria-label="Cabeça translúcida com rede neural verde luminosa">
+<defs><radialGradient id="hg" cx="50%" cy="40%"><stop offset="0%" stop-color="#5b2ea6" stop-opacity=".85"/><stop offset="100%" stop-color="#140a2b" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="260" cy="120" rx="250" ry="115" fill="url(#hg)"/>
+<path d="M300 30c55 8 92 48 92 98 0 34-16 58-38 76l-6 26h-58l4-34c-34-8-60-34-66-70-7-48 28-96 72-96z" fill="rgba(201,184,255,.10)" stroke="rgba(201,184,255,.55)" stroke-width="1.6"/>
+<g stroke="rgba(140,255,0,.75)" stroke-width="1.3">
+<path d="M270 70 320 55 360 90 330 130 280 125 250 95Z" fill="none"/><path d="M320 55 330 130M270 70l10 55M360 90l-80 35M250 95l80 35" fill="none"/></g>
+<g fill="#8cff00"><circle cx="270" cy="70" r="5"/><circle cx="320" cy="55" r="6"/><circle cx="360" cy="90" r="5"/><circle cx="330" cy="130" r="6"/><circle cx="280" cy="125" r="5"/><circle cx="250" cy="95" r="4"/></g>
+<g fill="#c9b8ff"><circle cx="120" cy="60" r="2.4"/><circle cx="160" cy="150" r="2"/><circle cx="430" cy="70" r="2.4"/><circle cx="450" cy="160" r="2"/><circle cx="90" cy="110" r="1.8"/></g></svg><p class="kick">Reprogramação mental em 30 dias</p><h1>Pense maior. <em>Aja à altura.</em></h1><p class="sub">Sua próxima fase precisa de uma nova postura. Dê direção à ambição, proteja seu foco e abra espaço para a vida que quer construir.</p>
 <a class="cta" href="#oferta">Ver o programa completo</a>
 <p class="price">De <s>R$ 299</s> por <b>R$ 49,90</b> · Pagamento único · acesso vitalício</p>
 <div class="phone" aria-label="Prévia da experiência no celular"><div class="screen">
@@ -94,11 +126,14 @@ background:linear-gradient(135deg,var(--a1),var(--a2));box-shadow:0 14px 34px -1
     <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <p id="breath" class="note">Respiração guiada de 1 minuto</p></div></div>
 <div class="stats"><div class="stat"><b>30 dias</b>para olhar a rotina</div><div class="stat"><b>4 pilares</b>para orientar escolhas</div><div class="stat"><b>1 atitude</b>mais consciente por dia</div></div></section>
+<div class="marquee" aria-hidden="true"><div>Prosperidade ✦ Foco ✦ Saúde ✦ Qualidade de vida ✦ Prosperidade ✦ Foco ✦ Saúde ✦ Qualidade de vida ✦&nbsp;</div></div>
 
 <section class="wrap"><p class="kick center">Sua ambição precisa de direção</p><h2 class="center">O próximo nível começa na próxima decisão</h2>
 <p class="sub center">Querer mais é só o ponto de partida. O que muda a trajetória é escolher o que recebe seu tempo, sua atenção e sua energia — todos os dias, inclusive nos dias comuns.</p><div class="grid"><article class="card rv"><span class="ic">🧭</span><p class="tag">Clareza</p><h3>Dê clareza ao que quer construir</h3><p>Objetivo nomeado vira decisão: você sabe o que perseguir, o que adiar e o que deixar de fora.</p></article><article class="card rv"><span class="ic">🎯</span><p class="tag">Atenção</p><h3>Coloque a atenção a seu favor</h3><p>Menos dispersão, mais presença: a atenção protegida transforma intenção em progresso visível.</p></article><article class="card rv"><span class="ic">🌙</span><p class="tag">Ritmo</p><h3>Sustente o ritmo com cuidado</h3><p>Energia cuidada sustenta a ambição: descanso e pausa fazem parte do plano, não são prêmio.</p></article><article class="card rv"><span class="ic">🌱</span><p class="tag">Consistência</p><h3>Uma escolha de cada vez</h3><p>Observar padrões, definir prioridades e agir com consistência durante 30 dias.</p></article></div></section>
 <section class="wrap"><p class="kick center">Como funciona</p><h2 class="center">30 dias. Uma nova direção.</h2>
-<p class="sub center">Quatro etapas para tirar o mindset do discurso e levar para as escolhas da rotina.</p><div class="steps"><article class="step rv"><p class="when">Dias 1–7 · Etapa 1</p><h3>Observar</h3><p>Antes de mudar, observe: padrões, reações automáticas e onde sua energia está indo.</p></article><article class="step rv"><p class="when">Dias 8–14 · Etapa 2</p><h3>Escolher</h3><p>Defina prioridades e o que fica de fora. Escolha é o que recebe seu tempo.</p></article><article class="step rv"><p class="when">Dias 15–21 · Etapa 3</p><h3>Praticar</h3><p>Pequenas ações diárias nos quatro pilares, com acompanhamento dos guias e da playlist.</p></article><article class="step rv"><p class="when">Dias 22–30 · Etapa 4</p><h3>Sustentar</h3><p>Transforme a prática em ritmo: o que continua depois dos 30 dias.</p></article></div></section>
+<p class="sub center">Quatro etapas para tirar o mindset do discurso e levar para as escolhas da rotina.</p><div class="jtabs" role="tablist"><button class="jtab" role="tab" aria-selected="true" data-info='["Dias 1–7 · Etapa 1", "Observar", "Antes de mudar, observe: padrões, reações automáticas e onde sua energia está indo."]'>Dias 1–7</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 8–14 · Etapa 2", "Escolher", "Defina prioridades e o que fica de fora. Escolha é o que recebe seu tempo."]'>Dias 8–14</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 15–21 · Etapa 3", "Praticar", "Pequenas ações diárias nos quatro pilares, com acompanhamento dos guias e da playlist."]'>Dias 15–21</button><button class="jtab" role="tab" aria-selected="false" data-info='["Dias 22–30 · Etapa 4", "Sustentar", "Transforme a prática em ritmo: o que continua depois dos 30 dias."]'>Dias 22–30</button></div>
+<div class="panel"><p class="when" id="j-when">Dias 1–7 · Etapa 1</p><h3 id="j-t">Observar</h3><p id="j-p">Antes de mudar, observe: padrões, reações automáticas e onde sua energia está indo.</p></div>
+<div class="steps"><article class="step rv"><p class="when">Dias 1–7 · Etapa 1</p><h3>Observar</h3><p>Antes de mudar, observe: padrões, reações automáticas e onde sua energia está indo.</p></article><article class="step rv"><p class="when">Dias 8–14 · Etapa 2</p><h3>Escolher</h3><p>Defina prioridades e o que fica de fora. Escolha é o que recebe seu tempo.</p></article><article class="step rv"><p class="when">Dias 15–21 · Etapa 3</p><h3>Praticar</h3><p>Pequenas ações diárias nos quatro pilares, com acompanhamento dos guias e da playlist.</p></article><article class="step rv"><p class="when">Dias 22–30 · Etapa 4</p><h3>Sustentar</h3><p>Transforme a prática em ritmo: o que continua depois dos 30 dias.</p></article></div></section>
 <section class="wrap center"><p class="kick">Quatro pilares</p><h2>Amplie a visão. Escolha o foco.</h2>
 <div class="tabs" role="tablist"><button class="tab" role="tab" aria-selected="true" data-info='["Prosperidade", "Observar crenças sobre merecimento e dinheiro, e dar direção concreta à ambição.", "Ritual do dia: nomear um objetivo e um próximo passo financeiro."]'>Prosperidade</button><button class="tab" role="tab" aria-selected="false" data-info='["Foco", "Proteger a atenção da dispersão e da comparação constante.", "Ritual do dia: 25 minutos de uma única tarefa, celular longe."]'>Foco</button><button class="tab" role="tab" aria-selected="false" data-info='["Saúde", "Cuidar da energia que sustenta a mudança: sono, pausa e corpo.", "Ritual do dia: respiração guiada antes de dormir."]'>Saúde</button><button class="tab" role="tab" aria-selected="false" data-info='["Qualidade de vida", "Crescer sem abrir mão de viver bem: presença nas relações e no descanso.", "Ritual do dia: uma pausa sem tela, com intenção."]'>Qualidade de vida</button></div>
 <div class="panel"><h3 id="panel-t">Prosperidade</h3><p id="panel-p">Observar crenças sobre merecimento e dinheiro, e dar direção concreta à ambição.</p>
@@ -139,6 +174,10 @@ const pl=$('#play');if(pl){let on=false,t0;pl.onclick=()=>{on=!on;pl.textContent
 pl.setAttribute('aria-label',on?'Pausar respiração guiada':'Iniciar respiração guiada');
 document.querySelector('.screen').classList.toggle('playing',on);
 $('#breath').textContent=on?'Inspire… 4 · Segure… 4 · Expire… 6':'Respiração guiada de 1 minuto'}}
+const pz=$('#pause');if(pz)pz.onclick=()=>{document.body.classList.toggle('paused');
+pz.textContent=document.body.classList.contains('paused')?'▶':'❚❚'};
+$$('.jtab').forEach(t=>t.onclick=()=>{$$('.jtab').forEach(u=>u.setAttribute('aria-selected',u===t));
+const d=JSON.parse(t.dataset.info);$('#j-when').textContent=d[0];$('#j-t').textContent=d[1];$('#j-p').textContent=d[2]});
 // quiz
 const Q=window.QUIZ;if(Q){let i=0,score={};const box=$('#quiz');
 const render=()=>{if(i>=Q.q.length){const win=Object.entries(score).sort((a,b)=>b[1]-a[1])[0][0];
